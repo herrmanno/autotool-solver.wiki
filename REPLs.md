@@ -1,5 +1,7 @@
 In [v0.1.0.0-rc.6](https://github.com/herrmanno/autotool-solver/releases/tag/v0.1.0.0-rc.6) there were three basic REPLs added.
 
+[![asciicast](https://asciinema.org/a/mYkmmY5u0xsnmsLkVsnmlLtOA.png)](https://asciinema.org/a/mYkmmY5u0xsnmsLkVsnmlLtOA)
+
 They work as following:
 
 ```
